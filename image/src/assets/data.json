@@ -1,0 +1,12 @@
+{
+    "products":[
+        {
+            "title":"Apple Laptop 32 inch",
+            "brand":"Apple"
+        },
+        {
+            "title":"LG tv 32 inch",
+            "brand":"LG"
+        }
+    ]
+}
